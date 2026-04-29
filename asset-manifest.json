@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/abbruchberlin/static/css/main.eee4e7fc.css",
+    "main.js": "/abbruchberlin/static/js/main.08e855cb.js",
+    "index.html": "/abbruchberlin/index.html",
+    "main.eee4e7fc.css.map": "/abbruchberlin/static/css/main.eee4e7fc.css.map",
+    "main.08e855cb.js.map": "/abbruchberlin/static/js/main.08e855cb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eee4e7fc.css",
+    "static/js/main.08e855cb.js"
+  ]
+}
